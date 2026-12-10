@@ -1,0 +1,40 @@
+SITE STERLING GATE CONSULTING - METTRE LE SITE EN LIGNE (GRATUIT, GITHUB PAGES)
+
+Contenu du dossier
+- index.html : le site complet (français + anglais)
+- logos/ : logos officiels SGC, favicon
+- .nojekyll : fichier technique a garder (il peut etre invisible sur votre ordinateur)
+
+1. Creer le depot
+   - Connectez-vous sur github.com (compte hamzaazeiz7-ctrl).
+   - En haut a droite : bouton « + » puis « New repository ».
+   - Repository name : sgc-site
+   - Cochez « Public » (obligatoire pour GitHub Pages gratuit).
+   - Cochez « Add a README file », puis « Create repository ».
+
+2. Envoyer les fichiers
+   - Dans le depot : « Add file » puis « Upload files ».
+   - Glissez TOUT le contenu de ce dossier (index.html, le dossier logos, .nojekyll).
+   - En bas : « Commit changes ».
+
+3. Activer le site
+   - « Settings » (onglet du depot) puis « Pages » dans le menu de gauche.
+   - Source : « Deploy from a branch ». Branch : « main », dossier « / (root) », puis « Save ».
+   - Attendez 1 a 2 minutes, rechargez la page : l'adresse s'affiche en haut,
+     normalement https://hamzaazeiz7-ctrl.github.io/sgc-site/
+
+4. Mettre a jour le site plus tard
+   - « Add file » puis « Upload files », glissez uniquement les fichiers modifies, « Commit changes ».
+   - Attendez 1 minute puis rechargez avec Ctrl+F5.
+
+5. Nom de domaine (facultatif, par exemple sterlinggate-consulting.com)
+   - Achetez le domaine chez un registraire (OVH, GoDaddy, Namecheap...).
+   - Dans Settings > Pages > « Custom domain », saisissez le domaine puis « Save ».
+   - Chez le registraire, ajoutez les enregistrements DNS indiques par GitHub
+     (4 enregistrements A vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153,
+     et un CNAME « www » vers hamzaazeiz7-ctrl.github.io).
+   - Cochez « Enforce HTTPS » quand la case devient disponible.
+
+A remplacer avant la mise en ligne
+- Email contact@sterlinggate-consulting.com (provisoire)
+- Liens Instagram et Facebook (provisoires)
