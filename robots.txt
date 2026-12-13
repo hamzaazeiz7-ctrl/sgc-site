@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hamzaazeiz7-ctrl.github.io/sgc-site/sitemap.xml
