@@ -1527,7 +1527,7 @@ pqRender(false);
 
 /* Qualité et confidentialité */
 const FORM_URL='';/* adresse d'envoi du formulaire : à renseigner une fois choisie par Hamza */
-const GC_CODE='';
+const GC_CODE='sgc';
 if(GC_CODE){const sw=(l,t,h)=>{const r=PV[l].find(x=>x[0]===t);if(r)r[1]=h};sw('fr',"Cookies et mesure d'audience","<p>Ce site <b>ne dépose aucun cookie</b>. Il mesure son audience avec un outil respectueux de la vie privée (GoatCounter), sans cookie, sans publicité et sans donnée personnelle : seules des statistiques anonymes (pages vues, boutons utilisés) sont comptées. Il garde aussi dans votre navigateur votre choix de langue (français ou anglais), que vous pouvez effacer à tout moment depuis les réglages de votre navigateur.</p>");sw('en','Cookies and analytics',"<p>This site <b>sets no cookies</b>. It measures its audience with a privacy-friendly tool (GoatCounter), with no cookies, no advertising and no personal data: only anonymous statistics (page views, buttons used) are counted. It also keeps your language choice (French or English) in your browser, which you can clear at any time in your browser settings.</p>")}
 
 if(FORM_URL){const sw2=(l,t,fn)=>{const r=PV[l].find(x=>x[0]===t);if(r)r[1]=fn(r[1])};
