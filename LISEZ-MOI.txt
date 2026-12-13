@@ -38,3 +38,13 @@ Contenu du dossier
 A remplacer avant la mise en ligne
 - Email contact@sterlinggate-consulting.com (provisoire)
 - Liens Instagram et Facebook (provisoires)
+
+6. Emplacements « A REMPLIR » (temoignages, logos clients, photo, chiffres reels)
+   - Ils sont invisibles pour les visiteurs.
+   - Pour les voir : ajoutez ?edition a la fin de l'adresse, par exemple
+     https://hamzaazeiz7-ctrl.github.io/sgc-site/?edition
+   - Envoyez les vrais contenus (avec l'accord ecrit des clients) pour qu'ils soient integres.
+
+7. Version precedente (v1.9)
+   - Gardee intacte : archives/index-v1.9.html et archives/SGC-site-v1.9.zip dans les fichiers du projet,
+     et dans l'historique GitHub (commit c9bac81).
