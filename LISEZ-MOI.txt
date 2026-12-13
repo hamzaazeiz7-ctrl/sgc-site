@@ -48,3 +48,23 @@ A remplacer avant la mise en ligne
 7. Version precedente (v1.9)
    - Gardee intacte : archives/index-v1.9.html et archives/SGC-site-v1.9.zip dans les fichiers du projet,
      et dans l'historique GitHub (commit c9bac81).
+
+8. Formulaire de contact (envoi automatique)
+   - Le code est pret : tant que FORM_URL est vide dans index.html, le formulaire propose WhatsApp ou email.
+   - Une fois le service d'envoi choisi (par exemple FormSubmit, gratuit), renseignez FORM_URL. Au premier test,
+     le service envoie un email d'activation a l'adresse de reception : cliquez sur « Activer ».
+   - Si l'envoi echoue, le site propose automatiquement WhatsApp ou email : aucune demande n'est perdue.
+
+9. Mesure des visites (sans cookie, gratuite)
+   - Creez un compte gratuit sur goatcounter.com : choisissez un code (par exemple sgc).
+   - Mettez ce code dans GC_CODE dans index.html (ou donnez-le a Claude). Les visites, pages vues et clics
+     (diagnostic, rendez-vous, WhatsApp, email, formulaire envoye) apparaissent alors sur CODE.goatcounter.com.
+   - Aucun cookie, aucune donnee personnelle : la page Confidentialite du site s'adapte automatiquement.
+
+10. Apparaitre sur Google
+   - Search Console (search.google.com/search-console) : ajoutez l'adresse du site, validez, puis envoyez le plan du site
+     (sitemap.xml). Demandez ensuite l'indexation de la page d'accueil.
+   - Google Business Profile (business.google.com) : creez la fiche « Sterling Gate Consulting »,
+     categorie « Consultant en gestion », adresse d'El Mourouj 1, telephone, lien vers le site. C'est ce qui fait
+     apparaitre le cabinet sur Google Maps et dans les recherches « pres de moi ».
+   - Une fois le nom de domaine achete, mettre a jour l'adresse dans robots.txt, sitemap.xml et les balises canonical/og:url.
